@@ -1,0 +1,10 @@
+id = SimpleMemo
+name = 심플메모
+name_en = Simple Memo
+repo = chokr0078/simple-memo
+date = 2027-01-01
+built = SimpleMemo.exe
+file = SimpleMemo.exe
+file = LICENSE.txt
+file = THIRD-PARTY.txt
+file = README.txt 읽어 주세요.md
